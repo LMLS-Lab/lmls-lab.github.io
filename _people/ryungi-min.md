@@ -2,7 +2,7 @@
 name: "Ryungi Min"
 role: "Undergrad Intern"        # TODO: confirm exact title, e.g. "Assistant Professor"
 group: "undergrad"                       # faculty | phd | ms | undergrad | alumni
-order: 6                              # lower = shown first within its group
+order: 9                              # lower = shown first within its group
 email: "minrg917@inha.edu"
 photo: "/assets/images/ryungi-min.jpg"                              # TODO: e.g. /assets/images/people/sunwoo-lee.jpg
 ---
