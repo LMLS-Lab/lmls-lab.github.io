@@ -7,6 +7,7 @@ authors: "Sanghoon Yeom†, Junhyuk Jo†, Haeyun Song, Sung Myung, Sunwoo Lee*,
 venue: "Small"
 year: 2026
 type: "journal"          # conference | journal | preprint | workshop
+note2: "JCR < 10%"
 doi: "10.1002/smll.74593"                     # DOI (without the https://doi.org/ prefix), optional
 bibtex: |
   @article{yeom2026morphology,

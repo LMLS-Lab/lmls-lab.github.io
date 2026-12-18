@@ -32,7 +32,7 @@ permalink: /publications/
               {% for pub in group %}
               <li class="pub">
                 <h4 class="pub__title">
-                  <a href="{{ pub.url | relative_url }}">{{ pub.title }}</a>{% if pub.note and pub.note != "" %} <span class="pub-note">{{ pub.note }}</span>{% endif %}
+                  <a href="{{ pub.url | relative_url }}">{{ pub.title }}</a>{% if pub.note and pub.note != "" %} <span class="pub-note">{{ pub.note }}</span>{% endif %}{% if pub.note2 and pub.note2 != "" %} <span class="pub-note pub-note--silver">{{ pub.note2 }}</span>{% endif %}
                 </h4>
                 <p class="pub__authors">{{ pub.authors | replace: "Sunwoo Lee", "<strong>Sunwoo Lee</strong>" }}</p>
                 <p class="pub__venue">{{ pub.venue }} · {{ pub.year }}</p>

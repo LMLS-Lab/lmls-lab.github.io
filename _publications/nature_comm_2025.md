@@ -7,6 +7,7 @@ authors: "Doyeop Kim, Jung-Woo Lee, Jihyun Lim, Sungjun Choi, Khimananda Acharya
 venue: "Nature Communications"
 year: 2025
 type: "journal"          # conference | journal | preprint | workshop
+note2: "JCR < 10%"
 doi: "10.1038/s41467-025-60672-x"                     # DOI (without the https://doi.org/ prefix), optional
 bibtex: |
   @article{kim2025highly,

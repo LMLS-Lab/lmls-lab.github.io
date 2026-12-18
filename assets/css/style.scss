@@ -16,6 +16,7 @@
   --color-brand-soft: #1a2340;
   --color-year: #9db4f0;
   --color-note: #f2994a;
+  --color-note-silver: #c9ced6;
   --radius: 10px;
   --max-width: 1100px;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -468,6 +469,9 @@ img { max-width: 100%; display: block; }
   font-weight: 700;
   margin-left: 8px;
   vertical-align: middle;
+}
+.pub-note--silver {
+  color: var(--color-note-silver);
 }
 
 .publication__meta { color: var(--color-ink-soft); margin-bottom: 0.2em; }
